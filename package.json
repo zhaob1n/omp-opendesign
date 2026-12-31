@@ -1,0 +1,10 @@
+{
+  "name": "omp-opendesign",
+  "version": "1.0.0",
+  "description": "OpenDesign provider with a rotating API-key pool for omp",
+  "keywords": ["omp", "omp-extension", "opendesign", "api-key-rotation"],
+  "files": ["opendesign.ts", "README.md"],
+  "omp": {
+    "extensions": ["./opendesign.ts"]
+  }
+}
