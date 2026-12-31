@@ -59,8 +59,8 @@ export OPENDESIGN_API_KEYS="sk-amr-...,sk-amr-..."   # comma/whitespace separate
 
 ```yaml
 modelRoles:
-  default: opendesign/deepseek-v4.1-flash-eco-1214:high
-  task: opendesign/deepseek-v4.1-flash-eco-1214:high
+  default: opendesign/deepseek-v4.1-flash-eco-1214:low
+  task: opendesign/deepseek-v4.1-flash-eco-1214:low
 ```
 
 No `retry.fallbackChains` entries are needed for key rotation.
